@@ -1,0 +1,177 @@
+[0.000000] (-) TimerEvent: {}
+[0.000274] (my_package) JobQueued: {'identifier': 'my_package', 'dependencies': OrderedDict()}
+[0.000323] (my_package) JobStarted: {'identifier': 'my_package'}
+[0.007031] (my_package) JobProgress: {'identifier': 'my_package', 'progress': 'cmake'}
+[0.007730] (my_package) Command: {'cmd': ['/usr/bin/cmake', '/home/jeonghansol/ros_projects/my_robot/my_package', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/jeonghansol/ros_projects/my_robot/install/my_package'], 'cwd': '/home/jeonghansol/ros_projects/my_robot/build/my_package', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'jeonghansol', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/jeonghansol', 'OLDPWD': '/home/jeonghansol/ros_projects/my_robot/my_package/src', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '1612', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/jeonghansol/ros_projects/my_robot/install:/home/jeonghansol/ros_projects/my_robot/my_package/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'jeonghansol', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'jeonghansol', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/jeonghansol-960XHA:@/tmp/.ICE-unix/1572,unix/jeonghansol-960XHA:/tmp/.ICE-unix/1572', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/98cc2bd5_45c8_48d3_87a2_1b1327bc8819', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.2JE0F3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.99', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/jeonghansol/ros_projects/my_robot/install/my_package:/home/jeonghansol/ros_projects/my_robot/my_package/install/my_package:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/jeonghansol/ros_projects/my_robot/build/my_package', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/jeonghansol/ros_projects/my_robot/install/my_package:/home/jeonghansol/ros_projects/my_robot/my_package/install/my_package:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.016818] (my_package) StdoutLine: {'line': b'-- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.099323] (-) TimerEvent: {}
+[0.200048] (-) TimerEvent: {}
+[0.300769] (-) TimerEvent: {}
+[0.379624] (my_package) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.401051] (-) TimerEvent: {}
+[0.408621] (my_package) StderrLine: {'line': b'\x1b[33mCMake Warning at /opt/ros/jazzy/share/rcutils/cmake/ament_cmake_export_libraries-extras.cmake:116 (message):\n'}
+[0.409166] (my_package) StderrLine: {'line': b"  Package 'rcutils' exports library 'dl' which couldn't be found\n"}
+[0.409274] (my_package) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[0.409364] (my_package) StderrLine: {'line': b'  /opt/ros/jazzy/share/rcutils/cmake/rcutilsConfig.cmake:41 (include)\n'}
+[0.409449] (my_package) StderrLine: {'line': b'  /opt/ros/jazzy/share/rosidl_runtime_c/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[0.409534] (my_package) StderrLine: {'line': b'  /opt/ros/jazzy/share/rosidl_runtime_c/cmake/rosidl_runtime_cConfig.cmake:41 (include)\n'}
+[0.409616] (my_package) StderrLine: {'line': b'  /opt/ros/jazzy/share/builtin_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[0.409696] (my_package) StderrLine: {'line': b'  /opt/ros/jazzy/share/builtin_interfaces/cmake/builtin_interfacesConfig.cmake:41 (include)\n'}
+[0.409773] (my_package) StderrLine: {'line': b'  /opt/ros/jazzy/share/rclcpp/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[0.409861] (my_package) StderrLine: {'line': b'  /opt/ros/jazzy/share/rclcpp/cmake/rclcppConfig.cmake:41 (include)\n'}
+[0.409940] (my_package) StderrLine: {'line': b'  CMakeLists.txt:2 (find_package)\n'}
+[0.410016] (my_package) StderrLine: {'line': b'\n'}
+[0.410091] (my_package) StderrLine: {'line': b'\x1b[0m\n'}
+[0.440776] (my_package) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.456914] (my_package) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.475553] (my_package) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.493471] (my_package) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.501146] (-) TimerEvent: {}
+[0.589432] (my_package) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.591431] (my_package) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.601294] (-) TimerEvent: {}
+[0.685862] (my_package) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[0.701505] (-) TimerEvent: {}
+[0.709649] (my_package) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[0.749278] (my_package) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.801642] (-) TimerEvent: {}
+[0.820881] (my_package) StderrLine: {'line': b'\x1b[33mCMake Warning at /opt/ros/jazzy/share/tracetools/cmake/ament_cmake_export_libraries-extras.cmake:116 (message):\n'}
+[0.821112] (my_package) StderrLine: {'line': b"  Package 'tracetools' exports library 'lttng-ust' which couldn't be found\n"}
+[0.821190] (my_package) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[0.821270] (my_package) StderrLine: {'line': b'  /opt/ros/jazzy/share/tracetools/cmake/tracetoolsConfig.cmake:41 (include)\n'}
+[0.821347] (my_package) StderrLine: {'line': b'  /opt/ros/jazzy/share/rclcpp/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[0.821422] (my_package) StderrLine: {'line': b'  /opt/ros/jazzy/share/rclcpp/cmake/rclcppConfig.cmake:41 (include)\n'}
+[0.821497] (my_package) StderrLine: {'line': b'  CMakeLists.txt:2 (find_package)\n'}
+[0.821572] (my_package) StderrLine: {'line': b'\n'}
+[0.821651] (my_package) StderrLine: {'line': b'\x1b[0m\n'}
+[0.821848] (my_package) StderrLine: {'line': b'\x1b[33mCMake Warning at /opt/ros/jazzy/share/tracetools/cmake/ament_cmake_export_libraries-extras.cmake:116 (message):\n'}
+[0.822005] (my_package) StderrLine: {'line': b"  Package 'tracetools' exports library 'lttng-ust-common' which couldn't be\n"}
+[0.822093] (my_package) StderrLine: {'line': b'  found\n'}
+[0.822167] (my_package) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[0.822238] (my_package) StderrLine: {'line': b'  /opt/ros/jazzy/share/tracetools/cmake/tracetoolsConfig.cmake:41 (include)\n'}
+[0.822310] (my_package) StderrLine: {'line': b'  /opt/ros/jazzy/share/rclcpp/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[0.822381] (my_package) StderrLine: {'line': b'  /opt/ros/jazzy/share/rclcpp/cmake/rclcppConfig.cmake:41 (include)\n'}
+[0.822452] (my_package) StderrLine: {'line': b'  CMakeLists.txt:2 (find_package)\n'}
+[0.822520] (my_package) StderrLine: {'line': b'\n'}
+[0.822587] (my_package) StderrLine: {'line': b'\x1b[0m\n'}
+[0.822652] (my_package) StderrLine: {'line': b'\x1b[33mCMake Warning at /opt/ros/jazzy/share/tracetools/cmake/ament_cmake_export_libraries-extras.cmake:116 (message):\n'}
+[0.822718] (my_package) StderrLine: {'line': b"  Package 'tracetools' exports library 'dl' which couldn't be found\n"}
+[0.822783] (my_package) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[0.822854] (my_package) StderrLine: {'line': b'  /opt/ros/jazzy/share/tracetools/cmake/tracetoolsConfig.cmake:41 (include)\n'}
+[0.822922] (my_package) StderrLine: {'line': b'  /opt/ros/jazzy/share/rclcpp/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[0.822985] (my_package) StderrLine: {'line': b'  /opt/ros/jazzy/share/rclcpp/cmake/rclcppConfig.cmake:41 (include)\n'}
+[0.823068] (my_package) StderrLine: {'line': b'  CMakeLists.txt:2 (find_package)\n'}
+[0.823133] (my_package) StderrLine: {'line': b'\n'}
+[0.823222] (my_package) StderrLine: {'line': b'\x1b[0m\n'}
+[0.823292] (my_package) StdoutLine: {'line': b'-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[0.838039] (my_package) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[0.901784] (-) TimerEvent: {}
+[0.946686] (my_package) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[0.947131] (my_package) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/jeonghansol/ros_projects/my_robot/my_package/include\n'}
+[0.947292] (my_package) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[0.948805] (my_package) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[0.949183] (my_package) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[0.951907] (my_package) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[0.953332] (my_package) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[0.962695] (my_package) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[0.963073] (my_package) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[0.964464] (my_package) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[0.965538] (my_package) StdoutLine: {'line': b'-- Configuring done (0.9s)\n'}
+[0.982013] (my_package) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[0.986752] (my_package) StdoutLine: {'line': b'-- Build files have been written to: /home/jeonghansol/ros_projects/my_robot/build/my_package\n'}
+[0.994379] (my_package) CommandEnded: {'returncode': 0}
+[0.994850] (my_package) JobProgress: {'identifier': 'my_package', 'progress': 'build'}
+[0.995742] (my_package) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jeonghansol/ros_projects/my_robot/build/my_package', '--', '-j8', '-l8'], 'cwd': '/home/jeonghansol/ros_projects/my_robot/build/my_package', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'jeonghansol', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/jeonghansol', 'OLDPWD': '/home/jeonghansol/ros_projects/my_robot/my_package/src', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '1612', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/jeonghansol/ros_projects/my_robot/install:/home/jeonghansol/ros_projects/my_robot/my_package/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'jeonghansol', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'jeonghansol', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/jeonghansol-960XHA:@/tmp/.ICE-unix/1572,unix/jeonghansol-960XHA:/tmp/.ICE-unix/1572', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/98cc2bd5_45c8_48d3_87a2_1b1327bc8819', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.2JE0F3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.99', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/jeonghansol/ros_projects/my_robot/install/my_package:/home/jeonghansol/ros_projects/my_robot/my_package/install/my_package:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/jeonghansol/ros_projects/my_robot/build/my_package', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/jeonghansol/ros_projects/my_robot/install/my_package:/home/jeonghansol/ros_projects/my_robot/my_package/install/my_package:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[1.002104] (-) TimerEvent: {}
+[1.083117] (my_package) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/talker.dir/src/talker.cpp.o\x1b[0m\n'}
+[1.091703] (my_package) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/listener.dir/src/listener.cpp.o\x1b[0m\n'}
+[1.102199] (-) TimerEvent: {}
+[1.202615] (-) TimerEvent: {}
+[1.303040] (-) TimerEvent: {}
+[1.403390] (-) TimerEvent: {}
+[1.503645] (-) TimerEvent: {}
+[1.604018] (-) TimerEvent: {}
+[1.704305] (-) TimerEvent: {}
+[1.804649] (-) TimerEvent: {}
+[1.905017] (-) TimerEvent: {}
+[2.005287] (-) TimerEvent: {}
+[2.105665] (-) TimerEvent: {}
+[2.206002] (-) TimerEvent: {}
+[2.306363] (-) TimerEvent: {}
+[2.406623] (-) TimerEvent: {}
+[2.506879] (-) TimerEvent: {}
+[2.607159] (-) TimerEvent: {}
+[2.707530] (-) TimerEvent: {}
+[2.807960] (-) TimerEvent: {}
+[2.908348] (-) TimerEvent: {}
+[3.008852] (-) TimerEvent: {}
+[3.109279] (-) TimerEvent: {}
+[3.209656] (-) TimerEvent: {}
+[3.310119] (-) TimerEvent: {}
+[3.410555] (-) TimerEvent: {}
+[3.511034] (-) TimerEvent: {}
+[3.611489] (-) TimerEvent: {}
+[3.711900] (-) TimerEvent: {}
+[3.812329] (-) TimerEvent: {}
+[3.912770] (-) TimerEvent: {}
+[4.013216] (-) TimerEvent: {}
+[4.113619] (-) TimerEvent: {}
+[4.214031] (-) TimerEvent: {}
+[4.314423] (-) TimerEvent: {}
+[4.387427] (my_package) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable talker\x1b[0m\n'}
+[4.414542] (-) TimerEvent: {}
+[4.514876] (-) TimerEvent: {}
+[4.554333] (my_package) StdoutLine: {'line': b'[ 75%] Built target talker\n'}
+[4.615108] (-) TimerEvent: {}
+[4.715612] (-) TimerEvent: {}
+[4.816006] (-) TimerEvent: {}
+[4.916505] (-) TimerEvent: {}
+[5.016969] (-) TimerEvent: {}
+[5.117389] (-) TimerEvent: {}
+[5.217878] (-) TimerEvent: {}
+[5.318371] (-) TimerEvent: {}
+[5.418856] (-) TimerEvent: {}
+[5.519335] (-) TimerEvent: {}
+[5.619805] (-) TimerEvent: {}
+[5.720152] (-) TimerEvent: {}
+[5.820585] (-) TimerEvent: {}
+[5.921010] (-) TimerEvent: {}
+[6.021448] (-) TimerEvent: {}
+[6.121920] (-) TimerEvent: {}
+[6.222377] (-) TimerEvent: {}
+[6.322803] (-) TimerEvent: {}
+[6.423174] (-) TimerEvent: {}
+[6.523612] (-) TimerEvent: {}
+[6.624026] (-) TimerEvent: {}
+[6.724461] (-) TimerEvent: {}
+[6.741033] (my_package) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable listener\x1b[0m\n'}
+[6.824679] (-) TimerEvent: {}
+[6.925132] (-) TimerEvent: {}
+[6.969275] (my_package) StdoutLine: {'line': b'[100%] Built target listener\n'}
+[6.982974] (my_package) CommandEnded: {'returncode': 0}
+[6.983705] (my_package) JobProgress: {'identifier': 'my_package', 'progress': 'install'}
+[6.994611] (my_package) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/jeonghansol/ros_projects/my_robot/build/my_package'], 'cwd': '/home/jeonghansol/ros_projects/my_robot/build/my_package', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'jeonghansol', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/jeonghansol', 'OLDPWD': '/home/jeonghansol/ros_projects/my_robot/my_package/src', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '1612', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/jeonghansol/ros_projects/my_robot/install:/home/jeonghansol/ros_projects/my_robot/my_package/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'jeonghansol', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'jeonghansol', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/jeonghansol-960XHA:@/tmp/.ICE-unix/1572,unix/jeonghansol-960XHA:/tmp/.ICE-unix/1572', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/98cc2bd5_45c8_48d3_87a2_1b1327bc8819', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.2JE0F3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.99', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/jeonghansol/ros_projects/my_robot/install/my_package:/home/jeonghansol/ros_projects/my_robot/my_package/install/my_package:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/jeonghansol/ros_projects/my_robot/build/my_package', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/jeonghansol/ros_projects/my_robot/install/my_package:/home/jeonghansol/ros_projects/my_robot/my_package/install/my_package:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[7.001326] (my_package) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[7.002015] (my_package) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[7.002167] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/lib/my_package/talker\n'}
+[7.009082] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/lib/my_package/listener\n'}
+[7.016159] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/ament_index/resource_index/package_run_dependencies/my_package\n'}
+[7.025304] (-) TimerEvent: {}
+[7.026871] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/ament_index/resource_index/parent_prefix_path/my_package\n'}
+[7.034292] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/environment/ament_prefix_path.sh\n'}
+[7.045042] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/environment/ament_prefix_path.dsv\n'}
+[7.055476] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/environment/path.sh\n'}
+[7.067823] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/environment/path.dsv\n'}
+[7.075740] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/local_setup.bash\n'}
+[7.090049] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/local_setup.sh\n'}
+[7.104048] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/local_setup.zsh\n'}
+[7.114715] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/local_setup.dsv\n'}
+[7.125520] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/package.dsv\n'}
+[7.125736] (-) TimerEvent: {}
+[7.136537] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/ament_index/resource_index/packages/my_package\n'}
+[7.147576] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/cmake/my_packageConfig.cmake\n'}
+[7.158367] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/cmake/my_packageConfig-version.cmake\n'}
+[7.169512] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/package.xml\n'}
+[7.181984] (my_package) CommandEnded: {'returncode': 0}
+[7.198224] (my_package) JobEnded: {'identifier': 'my_package', 'rc': 0}
+[7.199581] (-) EventReactorShutdown: {}

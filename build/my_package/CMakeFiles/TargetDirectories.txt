@@ -1,5 +1,7 @@
 /home/jeonghansol/ros_projects/my_robot/build/my_package/CMakeFiles/uninstall.dir
-/home/jeonghansol/ros_projects/my_robot/build/my_package/CMakeFiles/my_package_uninstall.dir
+/home/jeonghansol/ros_projects/my_robot/build/my_package/CMakeFiles/ament_cmake_internal_uninstall.dir
+/home/jeonghansol/ros_projects/my_robot/build/my_package/CMakeFiles/talker.dir
+/home/jeonghansol/ros_projects/my_robot/build/my_package/CMakeFiles/listener.dir
 /home/jeonghansol/ros_projects/my_robot/build/my_package/CMakeFiles/test.dir
 /home/jeonghansol/ros_projects/my_robot/build/my_package/CMakeFiles/edit_cache.dir
 /home/jeonghansol/ros_projects/my_robot/build/my_package/CMakeFiles/rebuild_cache.dir

@@ -1,1 +1,1 @@
-prepend-non-duplicate-if-exists;PATH;bin
+/home/jeonghansol/ros_projects/my_robot/build/my_package/ament_cmake_environment_hooks/path.dsv

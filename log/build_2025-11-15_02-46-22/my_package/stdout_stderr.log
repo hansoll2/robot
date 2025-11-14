@@ -1,0 +1,92 @@
+-- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+[33mCMake Warning at /opt/ros/jazzy/share/rcutils/cmake/ament_cmake_export_libraries-extras.cmake:116 (message):
+  Package 'rcutils' exports library 'dl' which couldn't be found
+Call Stack (most recent call first):
+  /opt/ros/jazzy/share/rcutils/cmake/rcutilsConfig.cmake:41 (include)
+  /opt/ros/jazzy/share/rosidl_runtime_c/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+  /opt/ros/jazzy/share/rosidl_runtime_c/cmake/rosidl_runtime_cConfig.cmake:41 (include)
+  /opt/ros/jazzy/share/builtin_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+  /opt/ros/jazzy/share/builtin_interfaces/cmake/builtin_interfacesConfig.cmake:41 (include)
+  /opt/ros/jazzy/share/rclcpp/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+  /opt/ros/jazzy/share/rclcpp/cmake/rclcppConfig.cmake:41 (include)
+  CMakeLists.txt:2 (find_package)
+
+[0m
+-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[33mCMake Warning at /opt/ros/jazzy/share/tracetools/cmake/ament_cmake_export_libraries-extras.cmake:116 (message):
+  Package 'tracetools' exports library 'lttng-ust' which couldn't be found
+Call Stack (most recent call first):
+  /opt/ros/jazzy/share/tracetools/cmake/tracetoolsConfig.cmake:41 (include)
+  /opt/ros/jazzy/share/rclcpp/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+  /opt/ros/jazzy/share/rclcpp/cmake/rclcppConfig.cmake:41 (include)
+  CMakeLists.txt:2 (find_package)
+
+[0m
+[33mCMake Warning at /opt/ros/jazzy/share/tracetools/cmake/ament_cmake_export_libraries-extras.cmake:116 (message):
+  Package 'tracetools' exports library 'lttng-ust-common' which couldn't be
+  found
+Call Stack (most recent call first):
+  /opt/ros/jazzy/share/tracetools/cmake/tracetoolsConfig.cmake:41 (include)
+  /opt/ros/jazzy/share/rclcpp/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+  /opt/ros/jazzy/share/rclcpp/cmake/rclcppConfig.cmake:41 (include)
+  CMakeLists.txt:2 (find_package)
+
+[0m
+[33mCMake Warning at /opt/ros/jazzy/share/tracetools/cmake/ament_cmake_export_libraries-extras.cmake:116 (message):
+  Package 'tracetools' exports library 'dl' which couldn't be found
+Call Stack (most recent call first):
+  /opt/ros/jazzy/share/tracetools/cmake/tracetoolsConfig.cmake:41 (include)
+  /opt/ros/jazzy/share/rclcpp/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+  /opt/ros/jazzy/share/rclcpp/cmake/rclcppConfig.cmake:41 (include)
+  CMakeLists.txt:2 (find_package)
+
+[0m
+-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/jeonghansol/ros_projects/my_robot/my_package/include
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Configured 'flake8' exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (0.9s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/jeonghansol/ros_projects/my_robot/build/my_package
+[ 25%] [32mBuilding CXX object CMakeFiles/talker.dir/src/talker.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/listener.dir/src/listener.cpp.o[0m
+[ 75%] [32m[1mLinking CXX executable talker[0m
+[ 75%] Built target talker
+[100%] [32m[1mLinking CXX executable listener[0m
+[100%] Built target listener
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/lib/my_package/talker
+-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/lib/my_package/listener
+-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/ament_index/resource_index/package_run_dependencies/my_package
+-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/ament_index/resource_index/parent_prefix_path/my_package
+-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/environment/ament_prefix_path.sh
+-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/environment/ament_prefix_path.dsv
+-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/environment/path.sh
+-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/environment/path.dsv
+-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/local_setup.bash
+-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/local_setup.sh
+-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/local_setup.zsh
+-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/local_setup.dsv
+-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/package.dsv
+-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/ament_index/resource_index/packages/my_package
+-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/cmake/my_packageConfig.cmake
+-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/cmake/my_packageConfig-version.cmake
+-- Symlinking: /home/jeonghansol/ros_projects/my_robot/install/my_package/share/my_package/package.xml

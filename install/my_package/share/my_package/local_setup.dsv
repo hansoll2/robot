@@ -1,2 +1,1 @@
-source;share/my_package/environment/ament_prefix_path.sh
-source;share/my_package/environment/path.sh
+/home/jeonghansol/ros_projects/my_robot/build/my_package/ament_cmake_environment_hooks/local_setup.dsv
